@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from scipy.interpolate import splprep, splev, interp1d
 
 NUM_POINTS = 600
-HALF_WIDTH_M = 0.50  # Default track half-width in meters (w_right, w_left)
+HALF_WIDTH_M = 0.40  # Default track half-width in meters (w_right, w_left)
 
 
 def load_yaml(file_path: Path) -> dict:
